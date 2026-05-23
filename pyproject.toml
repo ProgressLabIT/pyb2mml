@@ -1,0 +1,66 @@
+[project]
+name = "pyb2mml"
+version = "0.2.0"
+description = "Pydantic v2 models for the ISA-95 manufacturing operations standard, with B2MML-conformant JSON aliases."
+authors = [
+    { name = "Luca Sorgiacomo", email = "luca@progresslab.it" }
+]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = [
+    "isa-95",
+    "isa-88",
+    "b2mml",
+    "batchml",
+    "manufacturing",
+    "mes",
+    "mom",
+    "pydantic",
+    "sap",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Manufacturing",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+
+dependencies = [
+    "pydantic>=2.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/ProgressLabIT/pyb2mml"
+Source = "https://github.com/ProgressLabIT/pyb2mml"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.27,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "pyb2mml"
+module-root = "src"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

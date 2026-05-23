@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Unzipped example payloads
+b2mml-src/Examples/courbon/
+b2mml-src/Examples/batchml_v0401/
+b2mml-src/Examples/*cough*/
+
+# Editor
+.idea/
+.vscode/
+.DS_Store
+
+# Session-local state
+.remember/
+.specstory/
